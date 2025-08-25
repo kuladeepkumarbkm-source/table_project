@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1,
+    "city_name": "Hyderabad"
+  },
+  {
+    "id": 2,
+    "city_name": "Mumbai"
+  },
+  {
+    "id": 3,
+    "city_name": "Delhi"
+  },
+  {
+    "id": 4,
+    "city_name": "Chennai"
+  },
+  {
+    "id": 5,
+    "city_name": "Bangalore"
+  }
+]

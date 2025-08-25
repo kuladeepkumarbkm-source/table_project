@@ -1,0 +1,62 @@
+[
+  {
+    "name": "Kuladeep",
+    "email": "kuladeep@example.com",
+    "age": 22,
+    "city": 1
+  },
+  {
+    "name": "Prachi",
+    "email": "prachi@example.com",
+    "age": 21,
+    "city": 2
+  },
+  {
+    "name": "Ravi",
+    "email": "ravi@example.com",
+    "age": 23,
+    "city": 3
+  },
+  {
+    "name": "Sneha",
+    "email": "sneha@example.com",
+    "age": 20,
+    "city": 4
+  },
+  {
+    "name": "Arjun",
+    "email": "arjun@example.com",
+    "age": 24,
+    "city": 5
+  },
+  {
+    "name": "Meena",
+    "email": "meena@example.com",
+    "age": 22,
+    "city": 1
+  },
+  {
+    "name": "Ramesh",
+    "email": "ramesh@example.com",
+    "age": 25,
+    "city": 2
+  },
+  {
+    "name": "Pooja",
+    "email": "pooja@example.com",
+    "age": 21,
+    "city": 3
+  },
+  {
+    "name": "Vikram",
+    "email": "vikram@example.com",
+    "age": 23,
+    "city": 4
+  },
+  {
+    "name": "Anjali",
+    "email": "anjali@example.com",
+    "age": 22,
+    "city": 5
+  }
+]
